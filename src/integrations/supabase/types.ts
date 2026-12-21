@@ -60,6 +60,42 @@ export type Database = {
         }
         Relationships: []
       }
+      document_access_logs: {
+        Row: {
+          access_request_id: string | null
+          authorized_name: string
+          delivered_at: string
+          document_id: string
+          id: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          access_request_id?: string | null
+          authorized_name: string
+          delivered_at?: string
+          document_id: string
+          id?: string
+          user_id: string
+        }
+        Update: {
+          access_request_id?: string | null
+          authorized_name?: string
+          delivered_at?: string
+          document_id?: string
+          id?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "document_access_logs_access_request_id_fkey"
+            columns: ["access_request_id"]
+            isOneToOne: false
+            referencedRelation: "access_requests"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       leads: {
         Row: {
           created_at: string
@@ -127,6 +163,10 @@ export type Database = {
           _role: Database["public"]["Enums"]["app_role"]
           _user_id: string
         }
+        Returns: boolean
+      }
+      record_document_delivery: {
+        Args: { _documents: string[]; _token: string; _user_id: string }
         Returns: boolean
       }
     }

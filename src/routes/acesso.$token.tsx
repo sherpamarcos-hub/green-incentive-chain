@@ -3,6 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { supabase } from "@/integrations/supabase/client";
 import { EttLogo } from "@/components/EttLogo";
 import { getApprovedDocuments } from "@/lib/access.functions";
+import { useServerFn } from "@tanstack/react-start";
 import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/acesso/$token")({
@@ -26,6 +27,7 @@ interface Row {
 }
 
 function AcessoPage() {
+  const fetchDocuments = useServerFn(getApprovedDocuments);
   const { token } = Route.useParams();
   const [row, setRow] = useState<Row | null>(null);
   const [loading, setLoading] = useState(true);
@@ -44,7 +46,7 @@ function AcessoPage() {
         return;
       }
       try {
-        const result = await getApprovedDocuments({ data: { token } });
+        const result = await fetchDocuments({ data: { token } });
         if (!active) return;
         if (!result) setNotFound(true);
         else setRow(result as Row);
@@ -55,7 +57,7 @@ function AcessoPage() {
       }
     })();
     return () => { active = false; };
-  }, [token]);
+  }, [token, fetchDocuments]);
 
   if (loading)
     return (
@@ -112,6 +114,9 @@ function AcessoPage() {
         </h1>
         <p className="mt-2 text-slate-600">
           Material de estudo do Programa ETT — {row.documents.length} bloco(s) liberado(s).
+        </p>
+        <p className="mt-3 text-sm text-slate-600">
+          Para controle de segurança, a entrega dos documentos registra sua conta, nome autorizado, documentos e horário no Lovable Cloud. Somente o administrador pode consultar esse histórico. O registro não comprova leitura nem autoriza cópias.
         </p>
         <div className="mt-6 border-l-4 border-primary bg-muted p-4 text-sm leading-relaxed text-foreground">
           <p><strong>Versão para avaliação crítica.</strong> Proposta ainda não validada; parâmetros e exemplos ilustrativos devem ser testados. As referências, afirmações jurídicas, benefícios e participações institucionais requerem verificação independente. A consulta não representa endosso de universidade ou órgão público.</p>

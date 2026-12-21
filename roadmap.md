@@ -9,3 +9,9 @@
 - [x] Harmonizar resumo, carta, apresentação, convite e documentos técnicos, preservando os controles de acesso.
 - [x] Verificar apresentação, resumo, carta, fluxo, FAQ, convite, adesão e termo no navegador; compilação sem erros. Documentos restritos não exercitados com conta aprovada.
 - [ ] Confirmar fontes primárias dos estudos citados antes de apresentação externa; aguarda referência verificável.
+
+# Registro interno de consultas
+
+- [x] Criar registros privados de entregas autorizadas, sem coleta de IP ou rastreador externo.
+- [x] Integrar entrega dos documentos ao registro e mostrar histórico no painel administrativo.
+- [ ] Verificar testes, permissões e fluxo de acesso.

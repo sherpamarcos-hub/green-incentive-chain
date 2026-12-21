@@ -8,6 +8,20 @@
       "when": 1790809382189,
       "tag": "0000_bind_document_access_to_verified_email",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797868655847,
+      "tag": "0001_document_delivery_audit",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797868732055,
+      "tag": "0002_restrict_document_log_write_grants",
+      "breakpoints": true
     }
   ]
 }

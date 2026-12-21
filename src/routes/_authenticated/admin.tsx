@@ -34,6 +34,14 @@ interface Request {
   approved_at: string | null;
 }
 
+interface DeliveryLog {
+  id: string;
+  user_id: string;
+  authorized_name: string;
+  document_id: string;
+  delivered_at: string;
+}
+
 function AdminPage() {
   const navigate = useNavigate();
   const [rows, setRows] = useState<Request[]>([]);
@@ -41,6 +49,8 @@ function AdminPage() {
   const [isAdmin, setIsAdmin] = useState<boolean | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [copied, setCopied] = useState<string | null>(null);
+  const [deliveries, setDeliveries] = useState<DeliveryLog[]>([]);
+  const [deliveryError, setDeliveryError] = useState(false);
 
   async function load() {
     setLoading(true);
@@ -62,6 +72,14 @@ function AdminPage() {
       .order("created_at", { ascending: false });
     if (error) setError(error.message);
     setRows((data ?? []) as Request[]);
+    const { data: logs, error: logError } = await supabase
+      .from("document_access_logs")
+      .select("id,user_id,authorized_name,document_id,delivered_at")
+      .order("delivered_at", { ascending: false })
+      .order("id", { ascending: false })
+      .limit(50);
+    setDeliveries(logs ?? []);
+    setDeliveryError(Boolean(logError));
     setLoading(false);
   }
 
@@ -164,6 +182,22 @@ function AdminPage() {
             />
           ))}
         </div>
+        <section className="mt-10" aria-labelledby="delivery-history">
+          <h2 id="delivery-history" className="text-xl font-bold text-slate-900">Histórico de entrega de documentos</h2>
+          <p className="mt-2 text-sm text-slate-600">Até 50 registros mais recentes. Horários de Brasília. Registra entrega preparada pelo servidor, não leitura, impressão ou cópia. Não recupera consultas anteriores à implantação.</p>
+          <button onClick={load} className="mt-3 rounded-lg border border-slate-300 px-3 py-2 text-sm">Atualizar histórico</button>
+          {deliveryError ? <p className="mt-4 text-red-600">Não foi possível consultar o histórico. Tente atualizar.</p> : deliveries.length === 0 ? <p className="mt-4 text-slate-500">Nenhuma entrega registrada ainda.</p> : (
+            <ul className="mt-4 space-y-3">
+              {deliveries.map((entry) => (
+                <li key={entry.id} className="rounded-xl border border-slate-200 bg-white p-4">
+                  <p className="font-semibold">{entry.authorized_name} — {getSector(entry.document_id)?.title ?? entry.document_id}</p>
+                  <p className="text-sm text-slate-600">{new Date(entry.delivered_at).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" })}</p>
+                  <p className="break-all text-xs text-slate-500">Conta: {entry.user_id}</p>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
       </main>
     </div>
   );
