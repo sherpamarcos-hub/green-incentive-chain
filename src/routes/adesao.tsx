@@ -70,7 +70,8 @@ function AdesaoPage() {
           <span className="text-[#1a5f2a]">Programa ETT</span>
         </h1>
         <p className="mt-6 text-lg text-slate-600 leading-relaxed">
-          O Programa ETT é obra autoral. Sua utilização por município, estado,
+          O Programa ETT é uma proposta em avaliação, com PCP experimental e
+          Espelho de trajetória, não saldo ou benefício garantido. Sua utilização por município, estado,
           cooperativa, indústria ou organização se dá mediante{" "}
           <strong className="text-slate-800">contrato de cessão de uso</strong>{" "}
           firmado com o proponente, sem prejuízo da autonomia técnica e
@@ -201,14 +202,11 @@ function AdesaoPage() {
             Enquadramento jurídico sugerido
           </h2>
           <p className="mt-3 text-slate-600 leading-relaxed">
-            A contratação por ente público pode se dar por{" "}
-            <strong>inexigibilidade de licitação</strong> em razão da
-            singularidade do objeto — obra autoral de metodologia institucional
-            regional — com fundamento nos arts. 74 e 75 da Lei nº 14.133/2021
-            (Nova Lei de Licitações), observada a análise da assessoria
-            jurídica do órgão contratante. Para cooperativas e entes privados,
-            aplica-se contrato particular de cessão de uso e prestação de
-            serviços técnicos, com proteção dos direitos autorais do Programa.
+            A forma de contratação por ente público depende de avaliação da
+            assessoria jurídica, do objeto e dos requisitos legais aplicáveis.
+            A autoria não determina automaticamente contratação direta. Para
+            entes privados, as condições de licença e prestação de serviços
+            dependem de contrato específico. Este modelo não é parecer jurídico.
           </p>
         </section>
 

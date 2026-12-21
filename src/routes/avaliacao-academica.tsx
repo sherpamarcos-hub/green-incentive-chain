@@ -41,21 +41,21 @@ function AvaliacaoAcademica() {
         <section className="mt-9">
           <h2 className="text-xl font-semibold">Questões para os grupos</h2>
           <ol className="mt-3 list-decimal space-y-2 pl-6">
-            <li>Formalizar as fórmulas de pontuação propostas; identificar variáveis, unidades, pesos, fontes de dados e parâmetros que ainda não estão definidos.</li>
+            <li>Examinar o PCP como hipótese metodológica; propor e testar fórmulas ou métodos qualitativos ou mistos, identificando variáveis, unidades, pesos, fontes e categorias adequados a diferentes realidades.</li>
             <li>Aplicar cenários simulados a diferentes portes de produtor e verificar sensibilidade, incentivos distorcidos e risco de dupla contagem.</li>
             <li>Examinar se documentos fiscais comprovam a prática alegada ou apenas uma compra ou venda; propor evidências complementares e custos de verificação.</li>
             <li>Estimar custos operacionais e condições mínimas de viabilidade econômica, separando hipóteses de dados observados.</li>
             <li>Apontar afirmações que dependem de convênios, decisão pública, análise jurídica ou aceite de bancos e compradores, sem tratá-las como benefícios garantidos.</li>
             <li>Entregar parecer fundamentado com achados favoráveis, objeções, fontes verificáveis, limitações e sugestões de teste em piloto.</li>
           </ol>
-          <p className="mt-4 text-sm text-muted-foreground">O material técnico contém parâmetros ilustrativos, não uma fórmula fechada ou validada. A ausência de dados suficientes também é um resultado legítimo do estudo.</p>
+          <p className="mt-4 text-sm text-muted-foreground">1 PCP e 5 PCP são exemplos experimentais para teste, não valores definitivos ou equivalências econômicas. O grupo poderá propor alterações fundamentadas de valores, fontes, variáveis, categorias e métodos, preservando a filosofia e o núcleo conceitual do ETT. Alterações desse núcleo dependem de aprovação do proponente, sem limitar a independência das conclusões. A ausência de dados suficientes também é resultado legítimo.</p>
         </section>
 
         <section className="mt-9 border-t border-border pt-7">
           <h2 className="text-xl font-semibold">Permissão proposta para esta atividade</h2>
-          <p className="mt-3">Após a liberação nominal ao professor, autorizo, sem cobrança e exclusivamente para esta atividade didática, que ele consulte, imprima e distribua cópias dos materiais aos grupos participantes. As cópias devem manter a autoria de Marcos Fernando Carvalho dos Santos e a indicação de versão de estudo. Esta permissão não inclui publicação aberta, redistribuição fora da turma, exploração comercial nem uso do material como endosso institucional.</p>
+          <p className="mt-3">Esta minuta não concede autorização de visita, consulta, impressão, cópia ou distribuição. Cada atividade depende de permissão direta do proponente, com destinatários, finalidade e alcance definidos. Uma liberação individual não autoriza automaticamente distribuir materiais à turma. As cópias expressamente autorizadas deverão preservar autoria e indicação de versão de estudo.</p>
           <p className="mt-3">Os pareceres pertencem a seus respectivos autores. Seu eventual compartilhamento externo pelo proponente depende de autorização dos autores e atribuição dos créditos correspondentes. A realização do trabalho não constitui validação oficial da universidade nem parceria institucional.</p>
-          <p className="mt-3 text-sm text-muted-foreground">Esta página é uma minuta de escopo e autorização; a liberação efetiva depende da identificação do professor e de confirmação direta entre as partes.</p>
+          <p className="mt-3 text-sm text-muted-foreground">Esta página é uma minuta de escopo, não uma autorização vigente. A identificação do responsável e a permissão direta são necessárias; autorizações individuais revogadas não são restabelecidas por este convite.</p>
         </section>
         <p className="mt-10">Atenciosamente,<br /><strong>Marcos Fernando Carvalho dos Santos</strong><br />Autor e proponente do Programa ETT</p>
       </main>

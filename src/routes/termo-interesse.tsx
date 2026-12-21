@@ -95,8 +95,7 @@ function TermoInteressePage() {
               8076077d108e7494143bdb5f40a82c31e6b4854223e054527cd0fd7897bf0b38
             </span>
             ).
-            A denominação "Programa ETT", a metodologia PCP (Perfil de
-            Coerência Produtiva), o Regulamento Institucional, o modelo de
+            A denominação "Programa ETT", a hipótese metodológica PCP, o Regulamento Institucional, o modelo de
             Governança (GT-ETT) e demais documentos publicados em{" "}
             <a href={SITE_URL} className="text-[#1a5f2a] underline">
               {SITE_URL.replace("https://", "")}
@@ -132,9 +131,9 @@ function TermoInteressePage() {
           <Clausula n="3" titulo="Confidencialidade recíproca">
             As partes tratarão como confidenciais as informações
             institucionais, técnicas e estratégicas trocadas nas conversas
-            preliminares, resguardado o direito de o autor divulgar
-            publicamente a existência do interesse manifestado, sem revelar
-            valores, condições ou dados sensíveis do(a) interessado(a).
+            preliminares, sendo a divulgação externa sujeita a autorização expressa compatível
+            com sua finalidade. A entrega de pareceres não autoriza publicação:
+            é necessário consentimento dos respectivos autores e atribuição de créditos.
           </Clausula>
 
           <Clausula n="4" titulo="Boa-fé negocial">

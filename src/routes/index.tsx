@@ -52,13 +52,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Infraestrutura pública regional que reconhece práticas produtivas sustentáveis usando NF-e e Nota de Produtor Rural — sem burocracia extra e sem custo obrigatório ao Estado.",
+          "Proposta regional em avaliação para organizar evidências e registrar a trajetória de práticas produtivas socioambientais.",
       },
       { property: "og:title", content: "Programa ETT — Espelho de Trajetória e Transparência" },
       {
         property: "og:description",
         content:
-          "Reconhecimento público de práticas sustentáveis a partir de dados fiscais já existentes. Para produtores, cooperativas, governos, empresas e investidores.",
+          "Espelho de trajetória, PCP experimental e benefícios voluntários contratuais, sem promessa de benefício garantido.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/` },
@@ -67,7 +67,7 @@ export const Route = createFileRoute("/")({
       {
         name: "twitter:description",
         content:
-          "Reconhecimento público de práticas sustentáveis sem burocracia extra, a partir de dados fiscais oficiais.",
+          "Proposta de trajetória documentada com fontes fiscais e complementares a avaliar.",
       },
     ],
     links: [{ rel: "canonical", href: `${SITE_URL}/` }],
@@ -93,13 +93,13 @@ const PROBLEMAS = [
     icon: Ban,
     tone: "text-[#c62828]/80",
     t: "Selos custam caro",
-    d: "Auditorias de R$ 15–50 mil por ano excluem quem produz de forma limpa, mas sem capital.",
+    d: "Custos e exigências de comprovação podem dificultar o acesso de pequenos produtores; sua dimensão precisa ser estudada.",
   },
   {
     icon: FileText,
     tone: "text-slate-400",
-    t: "O SBCE ignora a produção primária",
-    d: "O mercado regulado de carbono exclui o pequeno produtor rural por definição legal.",
+    t: "Instrumentos têm objetivos diferentes",
+    d: "O ETT não substitui instrumentos regulados, cadastros ou certificações. Propõe examinar a trajetória produtiva.",
   },
   {
     icon: AlertTriangle,
@@ -126,14 +126,14 @@ const PASSOS = [
   {
     n: "03",
     icon: Users,
-    t: "Validação GT-ETT",
-    d: "SEFAZ, Emater, cooperativas e academia validam por amostragem.",
+    t: "Análise fundamentada",
+    d: "Critérios, fontes e limitações serão testados; futuros GTs dependem de constituição própria.",
   },
   {
     n: "04",
     icon: Award,
     t: "ETT Espelho",
-    d: "Trajetória pública, comparável e auditável.",
+    d: "Histórico rastreável, não saldo. Dados individuais não são publicados automaticamente.",
   },
 ];
 
@@ -170,22 +170,22 @@ const BENEFICIARIOS = [
   {
     icon: Users,
     t: "Pequenos Produtores",
-    d: "Acesso a mercados, crédito verde e reconhecimento sem custo de certificação.",
+    d: "Possibilidade de apresentar trajetória documentada a parceiros, sem garantia de compra ou crédito.",
   },
   {
     icon: Building2,
     t: "Grandes Marcas",
-    d: "Rastreabilidade de Escopo 3 e mitigação de risco de greenwashing.",
+    d: "Evidências para análise de fornecedores, sem garantia de conformidade ou atendimento a padrões.",
   },
   {
     icon: Landmark,
     t: "Governos",
-    d: "Dados em tempo real para políticas públicas e eficiência fiscal.",
+    d: "Possível apoio informativo, dependente de avaliação e acordos, sem integração garantida.",
   },
   {
     icon: TrendingUp,
     t: "Investidores",
-    d: "Identificação de cadeias resilientes e alinhadas a critérios ESG.",
+    d: "Informações para análise própria, sem promessa de retorno ou certificação de cadeias.",
   },
 ];
 
@@ -193,22 +193,22 @@ const BENEFICIARIOS = [
 const FAQ = [
   {
     q: "Qual é o lastro do ETT?",
-    a: "Documental e fiscal. Cada registro utiliza NF-e ou Nota de Produtor Rural já emitidas e recebidas pelo Estado. Não é ativo financeiro.",
+    a: "Documentos fiscais são fontes a testar com evidências complementares. Uma nota comprova uma operação, não necessariamente a prática ou seu impacto. O ETT não é ativo financeiro.",
   },
   {
     q: "O ETT é crédito de carbono?",
-    a: "Não. É reconhecimento reputacional, não negociável. Pode servir de pré-qualificação para uma futura certificação.",
+    a: "Não. É uma proposta de registro de trajetória, não negociável. Não substitui certificação nem garante pré-qualificação.",
   },
   {
     q: "Como evita a dupla contagem?",
-    a: "Cada NF-e possui chave única registrada na SEFAZ. É impossível duplicar por construção.",
+    a: "O método deverá identificar ações e cruzar evidências para reduzir dupla contagem. Uma chave fiscal única não impede todos os tipos de reutilização ou fraude.",
   },
   {
     q: "O projeto já está em operação?",
-    a: "É um conceito registrado (CBL), em busca de parceiro-âncora para um piloto de 12 meses em Minas Gerais.",
+    a: "É uma proposta em avaliação, não uma operação institucional comprovada. Parceiros, custos, duração e desenho de eventual piloto dependem de acordos próprios.",
   },
   {
-    q: "Quem responde tecnicamente?",
+    q: "Quem é o proponente?",
     a: "Marcos Fernando Carvalho dos Santos, proponente e autor (Pouso Alegre, MG).",
   },
 ];
@@ -307,8 +307,8 @@ function LandingPage() {
               Reconhecimento ambiental que o produtor já merece
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/90 md:text-xl">
-              Sem burocracia extra. Sem custo. Sem formulário novo. O ETT
-              transforma a Nota Fiscal em reputação sustentável.
+              Uma proposta em avaliação para organizar evidências e registrar
+              a trajetória produtiva. Não é saldo nem promessa de benefício financeiro.
             </p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <button
@@ -326,7 +326,7 @@ function LandingPage() {
             </div>
             <span className="mt-8 inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-xs font-medium text-white/90 backdrop-blur">
               <ShieldCheck className="h-3.5 w-3.5" />
-              Baseado em dados da SEFAZ · Registro CBL · Lei nº 9.610/1998
+              Referência conceitual v2.2 · Evidências e metodologia em estudo
             </span>
           </Reveal>
         </div>
@@ -347,14 +347,14 @@ function LandingPage() {
           <Reveal delay={80}>
             <div className="mt-8 rounded-xl border border-[#1a5f2a]/15 bg-white p-8 shadow-sm md:p-10">
               <p className="text-4xl font-semibold text-[#1a5f2a] md:text-5xl">
-                US$ 5,7 trilhões
+                Evidências antes de promessas
               </p>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
-                em danos ambientais anuais causados pelos 10% maiores
-                consumidores do mundo.
+                Organizar a trajetória exige examinar fontes, contexto, limitações
+                e custos de verificação, sem presumir resultados ambientais.
               </p>
               <p className="mt-2 text-xs text-slate-500">
-                Fonte: Oxford / Leiden, 2026.
+                As referências Oxford/Leiden dos textos históricos aguardam confirmação na fonte primária.
               </p>
             </div>
           </Reveal>
@@ -389,8 +389,8 @@ function LandingPage() {
               Do campo ao reconhecimento em 4 passos
             </h2>
             <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
-              O produtor não precisa preencher nada novo. O ETT usa o que ele já
-              emite.
+              Documentos existentes são um ponto de partida. O estudo deverá
+              avaliar quais evidências adicionais são necessárias.
             </p>
           </Reveal>
 
@@ -436,8 +436,8 @@ function LandingPage() {
 
           <Reveal delay={120}>
             <p className="mt-12 rounded-r-xl border-l-4 border-[#1a5f2a] bg-[#e8f5e9] p-6 text-base leading-relaxed text-[#212529]">
-              Não criamos burocracia. Reaproveitamos o que o produtor já emite e
-              o que o Estado já recebe.
+              Buscamos aproveitar registros existentes, sem presumir que uma nota fiscal
+              comprove uma prática ou seu impacto. Métodos e custos serão avaliados.
             </p>
           </Reveal>
         </div>
@@ -544,10 +544,9 @@ function LandingPage() {
               Onde o ETT se encaixa entre os instrumentos existentes
             </h2>
             <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-700">
-              O Brasil já dispõe de crédito rural sustentável, cadastro
-              ambiental e selos de rastreabilidade. Nenhum deles, porém,
-              reconhece a prática cotidiana do pequeno produtor a partir do
-              registro fiscal que ele já emite. É esse vazio que o ETT ocupa.
+              O Brasil dispõe de instrumentos de crédito rural, cadastro ambiental
+              e rastreabilidade com finalidades distintas. O ETT propõe estudar
+              uma camada de trajetória documentada, sem substituir esses instrumentos.
             </p>
           </Reveal>
 
@@ -566,7 +565,7 @@ function LandingPage() {
                       O que faz
                     </th>
                     <th scope="col" className="px-5 py-4 font-semibold text-[#2d7d32]">
-                      Lacuna que o ETT atende
+                      Contribuição proposta do ETT
                     </th>
                   </tr>
                 </thead>
@@ -660,9 +659,10 @@ function LandingPage() {
                 <div className="flex items-center gap-3">
                   <Unlock className="h-5 w-5 text-[#1a5f2a]" />
                   <h3 className="text-lg font-semibold text-[#1a5f2a]">
-                    Materiais Públicos
+                    Materiais de Apresentação
                   </h3>
                 </div>
+                <p className="mt-3 text-sm text-slate-600">Consulta, cópia e distribuição dependem de permissão direta do proponente. Esta indicação não substitui uma proteção de acesso.</p>
                 <ul className="mt-5 space-y-2">
                   {freeSectors.map((s) => (
                     <li key={s.id}>
@@ -694,7 +694,7 @@ function LandingPage() {
                   onClick={() => window.print()}
                   className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#1a5f2a] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#164f23]"
                 >
-                  <Download className="h-4 w-4" /> Baixar Gratuitamente
+                  <Download className="h-4 w-4" /> Imprimir com autorização
                 </button>
               </div>
             </Reveal>

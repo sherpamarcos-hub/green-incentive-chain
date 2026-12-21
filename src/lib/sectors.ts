@@ -34,7 +34,7 @@ export const SECTORS: Sector[] = [
     id: "comofunciona",
     title: "Como Funciona",
     teaser:
-      "Fluxo em 4 passos: ação sustentável → comprovação fiscal → validação do GT-ETT → ETT Espelho.",
+      "Fluxo proposto: prática → evidências → análise fundamentada → Espelho de trajetória.",
     restricted: false,
   },
   {
@@ -46,16 +46,16 @@ export const SECTORS: Sector[] = [
   },
   {
     id: "pcp",
-    title: "Proposta PCP — Pontos de Consistência Produtiva",
+    title: "Proposta PCP — Hipótese Metodológica",
     teaser:
-      "Metodologia técnica de pontuação: fontes de dados, cálculo, categorias e níveis de consistência.",
+      "Fontes, variáveis, categorias e exemplos experimentais para avaliação por grupos de estudo e GTs.",
     restricted: true,
   },
   {
     id: "regulamento",
     title: "Regulamento de Benefícios e Elegibilidade",
     teaser:
-      "Regras formais: quem pode participar, direitos, deveres, tetos de acumulação e sanções.",
+      "Diretrizes em estudo: participação, benefícios voluntários contratuais e limites do reconhecimento.",
     restricted: true,
   },
   {
