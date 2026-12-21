@@ -14,4 +14,4 @@
 
 - [x] Criar registros privados de entregas autorizadas, sem coleta de IP ou rastreador externo.
 - [x] Integrar entrega dos documentos ao registro e mostrar histórico no painel administrativo.
-- [ ] Verificar testes, permissões e fluxo de acesso.
+- [x] Verificar quatro testes, permissões e navegador com conta temporária: entrega registrada, histórico administrativo, bloqueio após revogação e negação a não administradores. Registros temporários removidos.
